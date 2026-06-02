@@ -1,0 +1,10 @@
+# Python dependencies for the Google Colab notebook:
+# image loading helpers, visualization and saving results with crosses.
+#
+# CUDA, nvcc and C++ OpenCV headers/libraries are system dependencies
+# and are installed in Colab with apt, not pip:
+#   apt-get install -y libopencv-dev
+
+numpy>=1.23
+matplotlib>=3.7
+opencv-python>=4.5

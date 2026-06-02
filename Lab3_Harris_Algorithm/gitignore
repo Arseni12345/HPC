@@ -1,0 +1,64 @@
+# Build artifacts
+harris_cuda
+harris_cuda.exe
+*.o
+*.obj
+*.out
+*.exe
+*.a
+*.so
+*.dll
+*.dylib
+*.lib
+
+# CUDA intermediate/generated files
+*.ptx
+*.cubin
+*.fatbin
+*.sass
+*.ii
+
+# CMake / Make build folders, if you add them later
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Local environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Note:
+# Do not ignore images/ and results/ because the README uses them
+# to show input images and visual experiment results.
